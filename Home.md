@@ -59,7 +59,7 @@ Where each update contains:
 
 a. The hex encoded string of the ID, which can be calculated using the [Web3 type converter](https://web3-type-converter.onbrn.com/), where the ID (example: "ETH-A") is converted to a bytes32 value. It's important to also check the `apply padding` checkbox.
 
-![Screenshot 2025-03-17 at 14.54.40](https://hackmd.io/_uploads/SJ-ZfJL3kl.png)
+![img1](https://github.com/user-attachments/assets/b10a4be3-63a4-4b1c-b296-c257c95fcdfb)
 
 b. The new rate in basis points (bps)
 
@@ -87,8 +87,7 @@ The IDs are either the name of the ilk (eg. "ETH-A") or either "DSR" or "SSR".
 4. Fill the parameter field with the desired updates following the parameters described above.
 5. Add the transaction and follow the usual signing process.
 
-![Screenshot 2025-03-17 at 10.21.16](https://hackmd.io/_uploads/BJCFq6B2yl.png)
-
+![img2](https://github.com/user-attachments/assets/62a07867-da28-4a94-90c6-1357cb4db173)
 
 ### Etherscan
 
@@ -99,7 +98,7 @@ Similarly, an almost identical process can be followed on Etherscan:
 4. Fill the parameter field with the desired updates following the parameters described above.
 5. Add the transaction and follow the usual signing process.
 
-![Screenshot 2025-03-17 at 12.49.51](https://hackmd.io/_uploads/SJJicTSn1g.png)
+![img3](https://github.com/user-attachments/assets/920d95d1-ce20-4950-9b57-f3b4521062c2)
 
 ## Checking Rates and configurations
 
@@ -111,26 +110,25 @@ Alternatively, it's possible to check the current rate of an Ilk directly on a b
 
 Find the `ilks` function and use the same ID encoding described on `Parameter Format` section. The function will return 2 values, copy the `duty`
 
-![Screenshot 2025-03-17 at 15.46.39](https://hackmd.io/_uploads/SJ5XCyU3ye.png)
+![img4](https://github.com/user-attachments/assets/999943b0-63bc-44d1-81b0-cc9438247fb7)
 
 After that, head to the Conv contract, and call the `rtob` function with the `duty` value:
 
-![Screenshot 2025-03-17 at 15.57.16](https://hackmd.io/_uploads/SkN0glI3Jg.png)
+![img5](https://github.com/user-attachments/assets/2b1acbb9-b67b-4b35-898f-14f88ac44cf3)
 
 The returned value will be the basis point rate.
 
 ### Checking DSR rate
 To get the current DSR directly from the contracts, just head to the `pot` contract and read the `dsr` variable.
 
-![Screenshot 2025-03-17 at 16.07.48](https://hackmd.io/_uploads/SyU77eL3Je.png)
+![img6](https://github.com/user-attachments/assets/042e2c5f-1242-44d5-8f5b-068ab4aa25b3)
 
 To convert to a basis rate, just follow the same process described on `checking ilks rates` section.
 
 ### Checking SSR rate
 Similarly, it's possible to read the `ssr` rate from the `susds` contract.
 
-![Screenshot 2025-03-17 at 16.09.36](https://hackmd.io/_uploads/BJ-6QlInkx.png)
-
+![img7](https://github.com/user-attachments/assets/01017bc2-a63b-4811-96c1-913aaa342f7a)
 
 To convert to a basis rate, just follow the same process described on `checking ilks rates` section.
 
@@ -138,13 +136,12 @@ To convert to a basis rate, just follow the same process described on `checking 
 ### Check configurations:
 On the DSCP contract, call the `cfgs` function, passing the ID of the rate. This function will return the `min`,`max` and `step` on basis points.
 
-![Screenshot 2025-03-17 at 15.59.30](https://hackmd.io/_uploads/HyO4ZeUnkg.png)
+![img8](https://github.com/user-attachments/assets/ba3c30cc-ef1f-4176-a66d-98b4f5da5614)
 
 ### Check TAU and TOC
 On the DSCP contract on etherscan, on the `read contract` tab it's possible to find the current values for both TAU and TOC, as well other public variables.
 
-![Screenshot 2025-03-27 at 09.43.33](https://hackmd.io/_uploads/SJg-OTfpke.png)
-
+![img9](https://github.com/user-attachments/assets/dba8ade6-5cb5-49b0-bf43-b5e95db3075c)
 
 
 ## Possible Errors and Solutions
