@@ -210,10 +210,10 @@ Batch Update (must be ordered):
 
 Addresses:
 ```
-SPBEAM: 0x4B5B12AC1bC588438Dcb08c28049e0956A589f0b
+SPBEAM: 0x8B6f10A312ea829eB950f4C2b117081eA8114405
 Conv:   0x0C2302276fe7cF508bEBEcf45e5b1c33e26f85F1
-JUG:    0xc62B866a8faA6AEff8B73d55B6F73B64b74e4fAd
-Vat:    0xE938502439f4a4bdA4C7D6484c8B6b22C9Cd0042
+JUG:    0x73d52a4a83f2fa236DD3B26808E96803b66a27e8
+VAT:    0x0c7a120f505979f491828Bebe5350ECa4C5790C1
 Safe:   0xe660384492b255C2b99E27e42E47Bc1CebfbAc47
 ```
 Available collaterals and configurations:
@@ -222,19 +222,19 @@ Available collaterals and configurations:
 TAU: 1 hour
 
 ETH-A
-current: 40
+current: 20
 Max:     30000
 Min:     0
 Step:    100
 
 ETH-B
-current: 80
+current: 50
 Max:     30000
 Min:     0
 Step:    100
 
 ETH-C
-current: 0
+current: 100
 Max:     30000
 Min:     0
 Step:    100
