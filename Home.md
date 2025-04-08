@@ -209,40 +209,42 @@ Batch Update (must be ordered):
 ## Sepolia
 
 Addresses:
-```
-SPBEAM: 0x8B6f10A312ea829eB950f4C2b117081eA8114405
-Conv:   0x0C2302276fe7cF508bEBEcf45e5b1c33e26f85F1
-JUG:    0x73d52a4a83f2fa236DD3B26808E96803b66a27e8
-VAT:    0x0c7a120f505979f491828Bebe5350ECa4C5790C1
-Safe:   0xe660384492b255C2b99E27e42E47Bc1CebfbAc47
+
+```json
+{
+  "Jug": "0x4ea1ec7787811fecfbb5d5cf62e0183444e68eda",
+  "Pot": "0xea11e6d2ae236ebaf769b585a8b2169832e2528e",
+  "SUsds": "0x518980f0a773a853b42166b3088fab6e5f876d75",
+  "Conv": "0x92E361f15942C93A12a875De79E59784cEfB14D4",
+  "SPBEAM": "0x52a1a4d26006273a24835126ce0626e671dca794",
+  "FalicitatorMsig": "<TBD>"
+}
 ```
 Available collaterals and configurations:
 
 ```
-TAU: 1 hour
+Available IDs:
+- ETH-A
+- ETH-B
+- ETH-C
+- WSTETH-A
+- WSTETH-B
+- WBTC-A
+- WBTC-B
+- WBTC-C
+- DSR
+- SSR
 
-ETH-A
-current: 20
-Max:     30000
-Min:     0
-Step:    100
+Configs (same for all IDs):
 
-ETH-B
-current: 50
-Max:     30000
-Min:     0
-Step:    100
+- Min: 2_00
+- Max: 30_00
+- Step: 1_00
 
-ETH-C
-current: 100
-Max:     30000
-Min:     0
-Step:    100
+Current value (same for all IDs): 5_00
 
-Note:
-On mainnet "DSR" and "SSR" are also valid inputs for setting parameters, however, they aren't configured on this deployment, therefore attempting to change it will fail.
+TAU: 5 minutes
 ```
 
 Example transaction:
-[Etherscan](https://sepolia.etherscan.io/tx/0x16e66c6018a0638dcd6505532aa4c8a31ad0591b62de59a6e2f33e20d38fc188)
-[Tenderly](https://dashboard.tenderly.co/tx/0x16e66c6018a0638dcd6505532aa4c8a31ad0591b62de59a6e2f33e20d38fc188)
+[Etherscan](https://sepolia.etherscan.io/tx/0x25f7185188ef0d6a1067281c97b8ff32233a0e8c1a6bf1df5d797453216629f8)
