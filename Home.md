@@ -206,6 +206,10 @@ Batch Update (must be ordered):
 
 # Testing
 
+> [!WARNING]
+> Ensure you are using the `FacilitatorMsig` wallet listed below for any of the networks.  
+> If you wish to test it using other wallets, please contact @oddaf or @amusingaxl.
+
 ## Sepolia
 
 Addresses:
