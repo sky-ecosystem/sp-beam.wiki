@@ -217,7 +217,7 @@ Addresses:
   "SUsds": "0x518980f0a773a853b42166b3088fab6e5f876d75",
   "Conv": "0x92E361f15942C93A12a875De79E59784cEfB14D4",
   "SPBEAM": "0x52a1a4d26006273a24835126ce0626e671dca794",
-  "FalicitatorMsig": "<TBD>"
+  "FalicitatorMsig": "0xe1c6f81D0c3CD570A77813b81AA064c5fff80309"
 }
 ```
 Available collaterals and configurations:
